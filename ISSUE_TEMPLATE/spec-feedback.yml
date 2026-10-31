@@ -1,0 +1,33 @@
+name: Specification feedback
+description: Questions, problems or suggestions about a specification.
+labels: ["spec-feedback"]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Section
+      description: Which part of the specification is this about? A section number or heading is fine.
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: What's unclear, missing or wrong? A concrete example or use case helps most.
+    validations:
+      required: true
+  - type: textarea
+    id: existing-work
+    attributes:
+      label: Related existing work
+      description: If an existing standard or convention already addresses this, please link it. We prefer to build on existing work.
+  - type: dropdown
+    id: perspective
+    attributes:
+      label: Your perspective
+      options:
+        - Publisher
+        - Agent developer
+        - Implementer of this spec
+        - Standards practitioner
+        - Other
