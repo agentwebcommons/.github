@@ -20,6 +20,12 @@ The publisher, not an agent's extraction heuristic, decides what the page's cont
 
 The specification is in draft.
 
+## Agent Traffic Conventions for OpenTelemetry
+
+**[Agent Traffic Conventions for OpenTelemetry](https://github.com/agentwebcommons/agent-traffic-otel)** define how a website records requests from agents in OpenTelemetry: which agent it was, how its identity was verified, what it was served, and how fresh that content was. They work on any site, with or without Altdown, so publishers can see how agents use their content in whatever analytics tool they already run, or in a collector of their own.
+
+The conventions are a draft, incubating here for contribution to the [OpenTelemetry semantic conventions](https://github.com/open-telemetry/semantic-conventions).
+
 ## How we work
 
 **We build on the existing web, not alongside it.** We start from what already exists: URLs, HTTP, HTML, Markdown, sitemaps, robots.txt, Schema.org, MCP, WebMCP, and other emerging work. We integrate with those efforts and fill gaps only where they leave one. A new specification has to justify itself; we don't create a parallel set of standards.
@@ -31,4 +37,4 @@ The specification is in draft.
 
 ## Get involved
 
-Read the [Altdown draft](https://github.com/agentwebcommons/altdown), open an issue, or start a discussion. Feedback from publishers, agent developers, and standards practitioners is especially welcome.
+Read the [Altdown draft](https://github.com/agentwebcommons/altdown) or the [Agent Traffic Conventions](https://github.com/agentwebcommons/agent-traffic-otel), open an issue, or start a discussion. Feedback from publishers, agent developers, and standards practitioners is especially welcome.
